@@ -117,6 +117,7 @@ flowchart TD
 | [0067-add-binary](https://github.com/Tharun4743/Java_Leetcode/tree/main/0067-add-binary/) | Easy |
 | [0400-nth-digit](https://github.com/Tharun4743/Java_Leetcode/tree/main/0400-nth-digit/) | Medium |
 | [0423-reconstruct-original-digits-from-english](https://github.com/Tharun4743/Java_Leetcode/tree/main/0423-reconstruct-original-digits-from-english/) | Medium |
+| [0507-perfect-number](https://github.com/Tharun4743/Java_Leetcode/tree/main/0507-perfect-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
