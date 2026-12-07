@@ -111,6 +111,7 @@ flowchart TD
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0423-reconstruct-original-digits-from-english](https://github.com/Tharun4743/Java_Leetcode/tree/main/0423-reconstruct-original-digits-from-english/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tharun4743/Java_Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0859-buddy-strings](https://github.com/Tharun4743/Java_Leetcode/tree/main/0859-buddy-strings/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +139,7 @@ flowchart TD
 | [0290-word-pattern](https://github.com/Tharun4743/Java_Leetcode/tree/main/0290-word-pattern/) | Easy |
 | [0402-remove-k-digits](https://github.com/Tharun4743/Java_Leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0423-reconstruct-original-digits-from-english](https://github.com/Tharun4743/Java_Leetcode/tree/main/0423-reconstruct-original-digits-from-english/) | Medium |
+| [0859-buddy-strings](https://github.com/Tharun4743/Java_Leetcode/tree/main/0859-buddy-strings/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
