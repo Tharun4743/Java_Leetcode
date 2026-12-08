@@ -102,6 +102,7 @@ flowchart TD
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0047-permutations-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tharun4743/Java_Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 ## Hash Table
@@ -131,6 +132,7 @@ flowchart TD
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0047-permutations-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -160,4 +162,8 @@ flowchart TD
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0402-remove-k-digits](https://github.com/Tharun4743/Java_Leetcode/tree/main/0402-remove-k-digits/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0047-permutations-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0047-permutations-ii/) | Medium |
 <!---LeetCode Topics End-->
