@@ -29,10 +29,12 @@ Governed by [LICENSE.md](LICENSE.md). • [Technical Report](REPORT.pdf)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,4 +47,12 @@ Governed by [LICENSE.md](LICENSE.md). • [Technical Report](REPORT.pdf)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
 <!---LeetCode Topics End-->
