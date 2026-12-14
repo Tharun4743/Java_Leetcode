@@ -28,6 +28,7 @@ Governed by [LICENSE.md](LICENSE.md). • [Technical Report](REPORT.pdf)
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
 ## Two Pointers
@@ -54,5 +55,10 @@ Governed by [LICENSE.md](LICENSE.md). • [Technical Report](REPORT.pdf)
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0045-jump-game-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0045-jump-game-ii/) | Medium |
 <!---LeetCode Topics End-->
