@@ -1,64 +1,94 @@
-# Java_Leetcode — Data Structures & Algorithms Solutions
+# ☕ Java_Leetcode — Data Structures & Algorithms Mastery Suite
+
+Curated algorithmic solutions and data structures implementations in Java, SQL, and Python covering arrays, strings, linked lists, trees, backtracking, greedy algorithms, and dynamic programming.
 
 [![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
-
-Curated **Java** solutions to LeetCode algorithmic problems organized into per-problem directories containing `Solution.java` implementations and problem notes.
+[![SQL](https://img.shields.io/badge/Database-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://leetcode.com/problemset/database/)
+[![Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-Proprietary-DC2626?style=flat-square)](LICENSE.md)
+[![Technical Report](https://img.shields.io/badge/Docs-REPORT.pdf-0284C7?style=flat-square)](REPORT.pdf)
 
 ---
 
-## ⚙️ Repository Structure & Approach
+## 🖼️ Visual Preview
 
 ```mermaid
 flowchart LR
-    Problem["LeetCode Problem Directory"] --> Solution["Solution.java Implementation"]
-    Solution --> Notes["Problem Markdown Notes"]
+    Repo["Java_Leetcode Repository"] --> ProblemDirs["67 Numbered Problem Directories"]
+    Repo --> RootFiles["Root Standalone Solutions & REPORT.pdf"]
+    ProblemDirs --> JavaSol["Solution.java (63 Java Files)"]
+    ProblemDirs --> SqlSol["Query Solutions (3 SQL Files)"]
+    ProblemDirs --> PySol["Python Solution (1 File)"]
+    ProblemDirs --> Notes["Per-Problem README.md Specifications"]
 ```
 
-- **Per-Problem Isolation**: Each problem lives in its own folder with a standalone `Solution.java` class.
-- **Core Topics Covered**: Arrays, Strings, Hashing, Two Pointers, Sliding Window, Trees, Graphs, Dynamic Programming, and Greedy algorithms.
+> Each problem directory pairs the original LeetCode problem statement (`README.md`) with a clean, self-contained `Solution` implementation, complemented by an overall [Technical Report](REPORT.pdf).
+
+---
+
+## ✨ Key Features
+
+- **Comprehensive Algorithmic Coverage**: 63 Java implementations spanning Two Pointers, Sliding Window, Prefix Sums, Matrix Traversal, Bit Manipulation, Stack/Monotonic Stack, Backtracking (`Permutations I & II`), Greedy (`Jump Game II`, `Remove K Digits`), and Dynamic Programming.
+- **Linked List & Binary Tree Structures**: Dedicated pointer and recursion solutions including `Add Two Numbers`, `Merge Two Sorted Lists`, `Linked List Cycle I & II`, `Odd Even Linked List`, `Middle of the Linked List`, `Reverse Linked List`, and `Same Tree`.
+- **Per-Problem Isolated Structure**: 67 numbered problem folders (`0001-two-sum` through `1800-maximum-ascending-subarray-sum`, plus `Java/Easy/0876-middle-of-the-linked-list`) paired with problem descriptions and constraints in `README.md`.
+- **Relational SQL & Multi-Language Support**: Includes SQL database solutions (`Rank Scores`, `Department Highest Salary`, `Not Boring Movies`) and Python (`To Lower Case`) alongside standalone root-level Java practice files.
+- **Technical Documentation**: Includes a compiled [Technical Report](REPORT.pdf) summarizing repository structure and algorithmic coverage.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Usage in Repository |
+| :--- | :--- | :--- |
+| **Primary Language** | Java (`Solution` classes) | 63 algorithmic & data-structure implementations across core DSA patterns |
+| **Database Queries** | SQL | 3 relational query solutions (`0178`, `0184`, `0620`) for ranking and aggregation |
+| **Scripting** | Python | String manipulation solution (`0709-to-lower-case.py`) |
+| **Documentation** | Markdown & PDF | Per-problem `README.md` specifications and `REPORT.pdf` technical report |
+| **Editor Metadata** | VS Code (`tasks.json`) | Workspace license notification configuration |
+
+---
+
+## 👤 Author & Links
+
+<table border="0" itemscope itemtype="https://schema.org/Person">
+  <tr>
+    <td width="130" align="center" valign="middle">
+      <img src="https://github.com/Tharun4743.png" width="105" style="border-radius: 6px;" alt="Tharunkumar K — Full Stack Developer & AI Systems Engineer at V.S.B. Engineering College" title="Tharunkumar K — V.S.B. Engineering College (VSBEC)" itemprop="image" />
+    </td>
+    <td>
+      <h3 itemprop="name">Tharunkumar K</h3>
+      <p>
+        <b itemprop="jobTitle">Full-Stack Systems Engineer &amp; AI/ML Developer</b> | <b>V.S.B. Engineering College (VSBEC)</b><br/>
+        🎓 <b>B.Tech in Information Technology</b> — <b>V.S.B. Engineering College, Karur</b> (Batch 2024–2028)<br/>
+        💼 <b>Full-Stack Engineering Intern</b> — <b>Neura Global</b> (Certificate ID: <code>NG/SIP/2026/015</code>) · <b>Software Intern</b> — <b>Infosys Springboard</b><br/>
+        🏆 <b>1st Place Winner</b> — <b>Code Thugs 2K26</b> | 🥉 <b>3rd Prize</b> — <b>Neural Minds AI/ML Hackathon</b><br/>
+        🇮🇳 <b>National Finalist</b> — <b>Odoo × NMIT 2026 &amp; India Innovates 2026</b> | 🚀 <b>SIH 2025 &amp; 2026 Top 50 Nominee</b>
+      </p>
+      <p>
+        🚀 <b>Flagship Engineering Systems:</b><br/>
+        • ⚡ <b>GOAT Code Editor (GOAT-CE)</b> — Real-Time Collaborative Web IDE, WebRTC Voice Mesh &amp; AI &nbsp;<a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>&nbsp;<a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a><br/>
+        • 🏛️ <b>VSBEC IT Vault (TaskManager)</b> — Institutional Task Governance, Coding Sandbox &amp; LeetCode/GitHub Sync &nbsp;<a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>&nbsp;<a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a><br/>
+        <a href="https://tharunkumark4743.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;
+        <a href="https://github.com/Tharun4743"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
+        <a href="https://www.linkedin.com/in/tharunkumark4743"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+        <a href="https://leetcode.com/u/Tharunkumar__K/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>&nbsp;
+        <a href="mailto:tharunkumark42007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🔒 License
 
-Governed by [LICENSE.md](LICENSE.md). • [Technical Report](REPORT.pdf)
+Copyright &copy; 2024–2026 **Tharunkumar K**. All Rights Reserved.  
+Governed by the [Proprietary and Strictly Restricted Software License](LICENSE.md). See also [REPORT.pdf](REPORT.pdf).
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0045-jump-game-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0045-jump-game-ii/) | Medium |
-| [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
-| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
-## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
-| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
-## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
-## Quicksort
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
-## Bubble Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0075-sort-colors](https://github.com/Tharun4743/Java_Leetcode/tree/main/0075-sort-colors/) | Medium |
-## String
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
-## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0045-jump-game-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0045-jump-game-ii/) | Medium |
-| [0942-di-string-match](https://github.com/Tharun4743/Java_Leetcode/tree/main/0942-di-string-match/) | Easy |
-## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0045-jump-game-ii](https://github.com/Tharun4743/Java_Leetcode/tree/main/0045-jump-game-ii/) | Medium |
-<!---LeetCode Topics End-->
+<!--
+SEO & Recruiter Metadata:
+Repository: Java_Leetcode (https://github.com/Tharun4743/Java_Leetcode)
+Author: Tharunkumar K | B.Tech Information Technology, V.S.B. Engineering College (VSBEC), Karur
+Role Alignment: Software Development Engineer (SDE), Java Backend Engineer, Algorithms & Data Structures
+Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linked Lists, Binary Trees, Backtracking, Greedy, Dynamic Programming, Sliding Window, Two Pointers, Prefix Sum, SQL
+-->
