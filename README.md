@@ -122,7 +122,7 @@ flowchart TD
 
 ## 🔒 License
 
-Copyright &copy; 2024–2026 **Tharunkumar K**. All Rights Reserved.  
+Copyright &copy; **Tharunkumar K**. All Rights Reserved.  
 Governed by the [Proprietary and Strictly Restricted Software License](LICENSE.md). See also [REPORT.pdf](REPORT.pdf).
 
 <!--
