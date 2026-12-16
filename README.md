@@ -132,3 +132,30 @@ Author: Tharunkumar K | B.Tech Information Technology, V.S.B. Engineering Colleg
 Role Alignment: Software Development Engineer (SDE), Java Backend Engineer, Algorithms & Data Structures
 Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linked Lists, Binary Trees, Backtracking, Greedy, Dynamic Programming, Sliding Window, Two Pointers, Prefix Sum, SQL
 -->
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+<!---LeetCode Topics End-->
