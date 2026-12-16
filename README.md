@@ -26,6 +26,46 @@ flowchart LR
 
 ---
 
+## Existing Solutions & Critical Gaps
+
+- **Fragmented Solution Snippets**: Typical LeetCode practice repositories store raw, unorganized source files without accompanying problem statements, constraints, or examples.
+- **Lack of Pattern Grouping**: Solutions are often dumped into a flat directory without consistent problem-number indexing or separation between algorithmic Java code, SQL queries, and Python scripts.
+- **Missing Reference Documentation**: Standalone code files rarely include a consolidated technical summary or per-problem specification for quick interview revision.
+
+---
+
+## Proposed Solution
+
+`Java_Leetcode` organizes 67 numbered LeetCode problem directories alongside root-level standalone Java practice files and a compiled [Technical Report](REPORT.pdf). Each problem folder pairs the original problem specification (`README.md`) with a self-contained `Solution` implementation in Java, SQL, or Python, enabling direct lookup by problem number and algorithmic pattern.
+
+---
+
+## Technical Approach & System Architecture
+
+```mermaid
+flowchart TD
+    Root["Java_Leetcode Repository"] --> Dirs["67 Numbered Problem Directories"]
+    Root --> Standalone["Root Standalone Java Files"]
+    Root --> Report["REPORT.pdf & LICENSE.md"]
+    Dirs --> Spec["Per-Problem README.md"]
+    Dirs --> JavaImpl["63 Java Solution Classes"]
+    Dirs --> SqlImpl["3 SQL Query Solutions"]
+    Dirs --> PyImpl["1 Python Solution"]
+    JavaImpl --> Patterns["Arrays, Strings, Linked Lists, Trees, Backtracking, Greedy, DP"]
+```
+
+- **Isolated Problem Modules**: Each numbered directory (`0001-two-sum` through `1800-maximum-ascending-subarray-sum`, plus `Java/Easy/0876-middle-of-the-linked-list`) encapsulates its own `README.md` and `Solution` file so solutions remain independent and easy to review.
+- **Multi-Language Coverage**: Algorithmic and data-structure problems are implemented in Java, relational database problems (`0178`, `0184`, `0620`) in SQL, and string utility practice (`0709-to-lower-case.py`) in Python.
+
+---
+
+## Impact
+
+- **Structured Interview Preparation**: Provides a single, indexed reference across core DSA patterns—Two Pointers, Sliding Window, Prefix Sums, Matrix Traversal, Linked Lists, Binary Trees, Backtracking, Greedy, and Dynamic Programming.
+- **Immediate Context**: Pairing every solution with its problem statement and constraints eliminates context-switching when reviewing solutions.
+
+---
+
 ## ✨ Key Features
 
 - **Comprehensive Algorithmic Coverage**: 63 Java implementations spanning Two Pointers, Sliding Window, Prefix Sums, Matrix Traversal, Bit Manipulation, Stack/Monotonic Stack, Backtracking (`Permutations I & II`), Greedy (`Jump Game II`, `Remove K Digits`), and Dynamic Programming.
