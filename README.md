@@ -137,10 +137,12 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Tharun4743/Java_Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Tharun4743/Java_Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -158,4 +160,8 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Tharun4743/Java_Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 <!---LeetCode Topics End-->
