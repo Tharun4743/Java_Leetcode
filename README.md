@@ -174,4 +174,8 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Tharun4743/Java_Leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/Tharun4743/Java_Leetcode/tree/main/0217-contains-duplicate/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0328-odd-even-linked-list](https://github.com/Tharun4743/Java_Leetcode/tree/main/0328-odd-even-linked-list/) | Medium |
 <!---LeetCode Topics End-->
