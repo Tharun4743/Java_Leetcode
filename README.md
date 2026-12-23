@@ -139,6 +139,7 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tharun4743/Java_Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0049-group-anagrams](https://github.com/Tharun4743/Java_Leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Tharun4743/Java_Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
 ## String
@@ -155,6 +156,7 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Tharun4743/Java_Leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Tharun4743/Java_Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
 ## Heap (Priority Queue)
@@ -164,6 +166,7 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0767-reorganize-string](https://github.com/Tharun4743/Java_Leetcode/tree/main/0767-reorganize-string/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -173,9 +176,18 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Tharun4743/Java_Leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Tharun4743/Java_Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0328-odd-even-linked-list](https://github.com/Tharun4743/Java_Leetcode/tree/main/0328-odd-even-linked-list/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
