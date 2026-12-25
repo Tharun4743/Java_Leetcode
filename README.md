@@ -176,6 +176,7 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Tharun4743/Java_Leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tharun4743/Java_Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Tharun4743/Java_Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 ## Linked List
@@ -190,4 +191,12 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Tharun4743/Java_Leetcode/tree/main/0169-majority-element/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tharun4743/Java_Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tharun4743/Java_Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 <!---LeetCode Topics End-->
