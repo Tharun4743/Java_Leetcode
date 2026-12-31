@@ -199,4 +199,8 @@ Core Topics: Java, Data Structures, Algorithms, LeetCode, Arrays, Strings, Linke
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tharun4743/Java_Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/Tharun4743/Java_Leetcode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 <!---LeetCode Topics End-->
